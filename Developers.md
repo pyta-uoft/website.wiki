@@ -23,9 +23,9 @@ If you would like to start a development PyTA website with refreshes automatical
     <summary><code>package.json</code></summary>
     <pre>
     {
-      "name": "pyta-website",
+      "name": "python-ta",
       "version": "1.0.0",
-      "description": "Website for the PyTA linter tool",
+      "description": "Repository which holds PyTA website devlopment",
       "main": "app.js",
       "scripts": {
         "build": "python build.py",
@@ -37,12 +37,12 @@ If you would like to start a development PyTA website with refreshes automatical
       },
       "repository": {
         "type": "git",
-        "url": "git+https://github.com/pyta-uoft/website.git"
+        "url": "git+https://github.com/{your username}/python-ta.git"
       },
-      "author": "",
+      "author": "{your username}",
       "license": "ISC",
       "bugs": {
-        "url": "https://github.com/pyta-uoft/website/issues"
+        "url": "https://github.com/{your username}/python-ta/issues"
       },
       "homepage": "https://www.cs.toronto.edu/~david/pyta/",
       "devDependencies": {
@@ -182,7 +182,7 @@ If you would like to start a development PyTA website with refreshes automatical
     </pre>
     </details>
 
-4. Run the develpoment server:
+4. Start the development server:
 
     ```
     npm install
